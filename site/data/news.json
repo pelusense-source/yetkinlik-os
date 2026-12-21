@@ -1,15 +1,27 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:47:29+00:00",
+  "generatedAt": "2026-12-21T16:02:57+00:00",
   "timezone": "Europe/Istanbul",
   "retentionDays": 45,
   "articles": [
     {
+      "id": "auto-c520c73c5b14bd7769e48740",
+      "sourceId": "ns33",
+      "title": "Download Facebook to find something totally you on Marketplace. - Facebook",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:59:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXJPOU9mdG9KMGxnbndlcXBSMGZocXdSa2VnNnZBTlBqdjc2elFLR0dTNE5MLXY5aFJFWENoVnVNMHFwRGwzXy03SWJlR3pPVkVPTlBOc3REQ2g2M2xKSWt2QkE5OGF2Mms2Q0hlNnNJQS1Gd1ZjcHB5R1dHeWJvX3VBVTRPblRnNldkNTZ3VkhLalpYWWMxamV3ZE9KYU0xMXIwdVREblN6TzkwcW5XRk4yUTcxcldXRmJpUQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-e3d84f509a3f444fed664f1a",
       "sourceId": "ns18",
       "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T12:27:56+00:00",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:30:09+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
@@ -20,9 +32,177 @@
       "id": "auto-55cbbc3158f7a931e46126f9",
       "sourceId": "ns18",
       "title": "The biggest upgrade to Gemini Live yet - blog.google",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T12:20:35+00:00",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:22:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-2cd3897cade37e5e6b24dbc1",
+      "sourceId": "ns13",
+      "title": "When Green Means Cheaper, Faster, and Better - Harvard Business Review",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:11:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UdlhlUEhZWFY5RVVHSzFmcTBqRHA3SC1GLUk3alR1eEZhdUQyc21Pd05GVW5oT3VIckxVdGV0elVjZDY5YzRMNDh2WXJNWVR3MzEzS0NBM1c3RUN0SW1mc25ZeHl6VC1Cd000R3ViOXZkS1Nv?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-f86e9d3d8313dcba9e5fcca5",
+      "sourceId": "ns33",
+      "title": "The Cannaley Treehouse Village is having an Open House, 1 to 5 p.m. tomorrow. You can tour all of the treehouses and staff will be available to answer all of your questions. Free hot chocolate or coffee from The Wheelhouse by earnest brew works, whil",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:04:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWHBzWi1JSWlGeU9RRDhsM3ZnRDd1VG9tc05FQUR5VDNGODBrRTlnOW9ET1Rad3ZZeEdKSXFvcjN0MnFSbEEzTm1mcVlQQ0lYa01JNzhCT3d5N3NEWTVIYnA4Q3h1cFoyWGEtbVNFVlhpSUhfTTJYcGN0MV92c1hpTjFKRy1rUTFQQ1dKYkhCMm5KMUVoNllJWko3MzZ5TlQyWVBMUER0Y2Zsek1NYzhZYmZTWEJqZk93TjNVS1RlMXJNcW1PSEhTNVgwNy1TTEVEWkdhUDNtRVM3UW9DQzVj?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-f86669c2de5c59a49cb46b52",
+      "sourceId": "ns21",
+      "title": "Nothing in B2B Is Inevitable Anymore: Live from Granola HQ on Agents That Fire Vendors, Million-Dollar AEs and One-Year Contracts",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:00:34+00:00",
+      "url": "https://www.saastr.com/nothing-in-b2b-is-inevitable-anymore-live-from-granola-hq-on-agents-that-fire-vendors-million-dollar-aes-and-one-year-contracts",
+      "summary": "We went LIVE at Granola HQ with 100+ folks crammed into the room. It was 8x oversubscribed. The first question was which advice I’d take back after years of giving it to founders. Our tagline in 2015 was “From Impossible to Inevitable.” Getting to $1M in revenue was brutal and could take two years. But... Continue Reading",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-3063284c11768b4c61583d47",
+      "sourceId": "ns33",
+      "title": "SUSPECTED DRUNK DRIVER ARRESTED BY CONSTABLE DEPUTY! Earlier today, Deputy Harrison with Constable Mark Herman’s Office arrested a suspect in the 17100 block of Hardy Toll Road for Driving While Intoxicated (DWI). 🚫 DON'T DRINK AND DRIVE! Impaired dr",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:46:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFhMVFFsTGhFUFJLNW1yNHdNcG9vblkta2doLTM1cUF1RF9GREM3bkk4YmFUcFJIR0FKbWJGT0xZMU1rZlhkOUQ4UjgyWkFPNlMyckxnWkw3aFVGVUU1UTBIWW1ydTE2UHk0MURIc0NXYjAyWUp1c09DczZyQzh1NGpQTC1MVXRMcGdLRjhB?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-94411b78a789c51ac038240d",
+      "sourceId": "ns17",
+      "title": "- Anthropic",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:26:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-28ab2690179906d7ec7ac995",
+      "sourceId": "ns33",
+      "title": "Akwa Ibom State Government. . #Live: Day 21 - Sights and Sounds of Obot Akara LGA | Christmas Unplugged 4.0 #ThisIsAkwaIbom #UmoEnoLive #ChristmasUnplugged4.0 #TheGoldenEra - Facebook",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:23:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWVCTUt4M2p5QXZ5Nkg1RDhQS21RUExDTnhld01WOFF1M0pJOVZBMVpTeG16UWFvYV80VTdFU0JoS195YjMtbnFFYkhzMm9INl9xZnhPQjhaOFZHSWFZdXpzSE9felJOSGlnc2p0Q0VPZnZqRDdGbS02dF9RbGxKVmozZkJQbm9NVmFEaVZvOHBjU29GZ21oWi02S3duQUVvRi0yXzR0eWRIZ3g0eS0tWHZPTU9fenFiSUotZTdQSVRVV2RjX0FYYlNoS1dQUmgwMDZnNQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-bf5baf883e30c7461d00b0c0",
+      "sourceId": "ns33",
+      "title": "Did you know that Cedar Rapids Animal Care and Control has a pet food pantry to fill in a gap for citizens of Cedar Rapids? Fueled all by donations, our pet food pantry has dry and wet cat and dog food. We often have treats and sometimes cat litter. ",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:22:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1kyRHlNUTUwNGlHY0dZdnF3QmprYnlVN0tMdTN3Qi1pWXJ0R05sNnlHNUtjWEZsdXYtZVR3dElHcC1WVUtveVRDdkpETHlVMG1rZHBkRDRlVkgxTkFiTlRMQUdGbTN5Y3JEamVVams1UGtoaWRRZHd4ZlVoTFRGck9PbXBocnduRTUwbE94UG11X3RaQjFDT0xVV0J4SnBVaTZta2gydDJCb0Y4SWRCYjhTTXNldkdXeHlYNHZmOFpNSFhyY3hQTEVycV9uYkRkc2lDNV9HZl8?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-a6370af3ceaa4470d077a52b",
+      "sourceId": "ns33",
+      "title": "🎄 Three shopping days left! Day 10 is your final chance to save 40% on apparel at Twin Pines Pro Shop. Don’t miss this chance to wrap up a great gift for your favorite golfer. Swing by Twin Pines today! 🎁 #CedarRapidsGolf #12DaysOfChristmas #HolidayG",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:01:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY0p6SEJLbXdwbjhKTW1BVDhsNWl0NktZLWlPeGpySWFwZVZFZjI2N3JMQUV1Z0drY25VWmpIaUVVejN0dUZwdTI0Qk5XOW8wV1UzZkU5OEZ2X0lOelA5X3UtWjZseWtSaW9KS2VhVjFtNlJFdGh6M1JKU3FOVTlCS1I3cEtaUl9FcGw5dGtyWGJaYVZoQ3haWDVoem91QWliNVRpbVNzSHRJNU9QY1lNTVFNR01CdlJkbVdlNWt0YTR0LXZBR1BWd3RQc09WZUd4bkg1RzNpa3NtUQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-9935b53850acd7226995d226",
+      "sourceId": "ns16",
+      "title": "Introducing OpenAI Voyager",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-f88820622189ed36cf7b2efb",
+      "sourceId": "ns33",
+      "title": "The holidays are all about making moments count. 🎄✨ From smarter branch experiences to seamless digital banking, BDO is here to make every moment easier, so you can focus on what truly matters. 💙 Happy Holidays from all of us at BDO! 💙💙💛 BDO is regul",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T13:00:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEhsWkduY1dDVkxmV211YldsSXh6NXowWUJjRXFjMGlUN09NM2R6dmYxUHQ3eEFFRFo1RE9vd3NfRWhoZlZ5R1hVVndtdUFlSFZ5X0lRRkM0RlAzLU5KQmN4RFFDdGg5VGpUSzBPZXdJbC1mX0hDZjYyakIyRmdIVEhtZGJlWU9YWndYNGM5eFNMVU4wRXlGS0xJSjREN1NLREJjVURvaVdxdkMxVVgyVnU3NUt4MVNxTG5vYmEySENyMldPeVpCQ0R6VFhlYlc5WHY2b1pYNA?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-54b111554b536b9ff3922cb8",
+      "sourceId": "ns17",
+      "title": "- Anthropic",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:24:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-7cadf06b65e4ac08b97a42f0",
+      "sourceId": "ns17",
+      "title": "- Anthropic",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:13:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6WXJxdnhvVmlyaG1KLXBVU3lHWmcxMkNXSWh2dDljckRfcmFlSm4xZnhSTVl1WjRJVDBRd1hTVkE2WG9uNnFLV0h3?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-65d9cb1b6d636f7f7c9f2c86",
+      "sourceId": "ns33",
+      "title": "وزارة التربية الوطنية - Ministry of National Education of Algeria‎ (@EducationAlgerie) - Facebook",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:03:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWticmZaTmQ1ZVdIaEpLQ0c1LUp1SlhpVDJVeEJmeTJnSkk5dVRiRmRob2QwT2ExVnc1TE5TRkRqaW5EcldwVEZUbjF5MFJSd2RJeDh6ZmQwS2tGRVg5b3JrQnNxcFk5TmFUTFF1TXNVRTc0aklfamhMdmNMNmRpZTAwS1BJdzh5THc?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-506bb6f4ca741d0a310a6502",
+      "sourceId": "ns08",
+      "title": "[Offer] Lightweight EU withdrawal button (Directive 2023/2673) + store credit (+10%) retention workflow — looking for 3 EU pilot stores - Shopify Community",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T11:37:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLU55Y3g1QllGbWJTZFZQODFSdDY3NW0yMV9kQUJ2NDhyemZYMTVSTXZKVjdxNHZDSWJucTlSQ1NNVWJPWXdsbks1STgxZDE3YnNpQjZJTnk2TWI2R25JSTlhQk5CY29WZFVyZGJTdkhGdWZHdDYwQUxqXzRKTWR6M2VFRjRJOWRsVGVMTUFNQkRfb0ZlVEFJdXBkZHU4OWFza09NTk1uVTg0T0RsZXR3clpOZUxTcXVoNWNXLWt2RVROakdXeUNBOG5hYlhINU1GNE4ybDYyQlFUcmJoR2VWYlRRSTBsblVnWFF6QTB3Z3BhWFB2?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -32,9 +212,237 @@
       "id": "auto-f95390ca7eeae7011e86de99",
       "sourceId": "ns17",
       "title": "- Anthropic",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T10:47:37+00:00",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T11:04:38+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uRjVaNUxPTVlWNXFDX21fSklJRUtEWGM5NFZUY1ZzQl9KODF5ZFQ4Nkk1WVZVd0U4ektTandIQzNoRVJ1MXZySnVOTHo3aWtFeko2Z1lrM0F5bmxL?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-821790e674a581f61acdda2e",
+      "sourceId": "ns08",
+      "title": "Apps by Alex Kwok - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:54:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pekRYT2NjYTUwZ1FsUGRta2Myb3JveU95ZEpLakJHX2hPa19udnJOc3FzRXBsSllRNUVSNU81VmNaLUFyWUtlNUhaRnVPYlBkU2dkZ1JtWQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-4e14cf9283c3359ab5d517b4",
+      "sourceId": "ns08",
+      "title": "tnova: PO to Draft Order - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56MFZUa2lUV0xHdnc4WnlLZldnYW5NajFuVGJPeF9BTzFBR3B0b0RldW44RGlPcmJmSjh0MnkwZG40dGFxNGM5QVlkQ1FGR29jNlBuZE1OeTFPZW1z?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-908d957bb6d18f209970a089",
+      "sourceId": "ns08",
+      "title": "SyncReply - Support inbox with each customer's orders beside every email - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03enRFa3ZXTnloX3NEV3RlaWVQTlJHeFNJd1VIbV9RZUpvZUk4MGR0aWw4TzFrMXotb3VIaWhodVpPMC1PNXV2cXdR?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-2b317ef48791cc5bc210b726",
+      "sourceId": "ns08",
+      "title": "Tapsy: Shoppable Reels - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VYWh1RUgtenVrUmlVbWxqeXp4cTF6ZWhUSzB3QVlCVFNEblFlT0VFdmRCS1h3dmVnOU1yeXZjQ2JpMmNUS2JMWElXbDlLOEM0VkMzcnB0Q2xsZw?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-23150f1461acd885cd6cad6c",
+      "sourceId": "ns08",
+      "title": "Klartrack - Find out which ads really bring your orders - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tZE1sY1B4MkFBQTh6OVA3LVBxRDNsY0d1RFhQY1hFeGtUbTV6QUZYOVJycWt6SUtvaVFqX2kyR2x6UFNPX1B4d3FB?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-0f9df3d63610b629b5390658",
+      "sourceId": "ns08",
+      "title": "Tukuvo: Email Marketing - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tOWJkbjJkWkVENG1ZTzYyV0tXUHJLOGVJRWswcl9ZX3VVYmR1ZjF6aVEtcmJ2anRtM0JMLWlWdFdobzJ5VmY3WFgwTEU?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-5513927ce0a1bbb8c9b7e32d",
+      "sourceId": "ns08",
+      "title": "Orchestre Stock Alerts - Low-stock alerts that recheck inventory before notifying you - Shopify App Store",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:44:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wM092TUxxNVVCdDZBMXo5NjI4bDRPSDlmMGtIaTVxbHA5WG9fUGIzRm03RWltRXlHS3dxLTZOQ3diQ2ZDVUNGVGZWanZMTW96VGc?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-28e534dd8c493359ba6ab966",
+      "sourceId": "ns13",
+      "title": "How McDonald’s Is Reinventing Its Strategy - Harvard Business Review",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:54:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Yb2hfM2RTNzYxVlNlb1J2Vl8tV19fNElHT0tKY1VKUDFOeEVmdnlFRDFETnBRaEZZakhpaXlDX2VRQTloOG5nWDlZam1yd2NudTdmVzNOOFlBWjZBRVhleUxUMTVkOXhuX2Vrb05McmNZZGdEYjZzRA?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-0f95eeb410406eebfeb14387",
+      "sourceId": "ns10",
+      "title": "Customers Collect Moments Now: What the ET CX+ Awards 2027 Reward - ET BrandEquity",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:17:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGp6S3M5MTRsN052T3UyU3d2MFJkaWsyQW8yQ1J6amkwdXM5cG54Rm4tbzBYOWx6QjFGbF9sSXFtTldHVFhlcHVHSG1ya19wRDlhaEdZZWU4VEhXaGhXdGk2UlRSRXIxdzFhS2VwTkRsd01HWURJdzE2eDY4TS1ROHA5dl9oMjVqUE1kZG4wOWF3SXRrSFBrN051ZWF1LTZoSk9RaV9aOFVJVTdhd1V4Y2hVU1kxc3JXYVNNbGpCN1dRNWxyXzlXQkxpVGhGSDJEamfSAdcBQVVfeXFMUHFqczRkdk5sTWF1QmxaZ1Nsc3lvSEFKaUJGRWV6Ujh0V3dBQWNZSGlHclpRVGxBWGZENVZyQm15Vk5kdUxBdi05TjRZOWVPaU11YV9aRi1Bc2lOLW41UnpxQ0Y0ZzUtRDMwd2lnRzRvVWM0N1RmQ2ZaU3FBYm9NVTFMZ3VYWTNWQ0JNQUxKQ28tMldxaDJSSTF0T2lHWmNrWjhKTHJUVWwwNHp0WE14SGZFR2xGZ0t2MXJucmMydms2OGYxSXNRR0thbExGUlBPZXJtQmx2SUE?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-446ffdd3202a17c57ae8693b",
+      "sourceId": "ns16",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:00:00+00:00",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-7686e777aa8296aa1571d7e9",
+      "sourceId": "ns16",
+      "title": "The next generation of game development",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T05:44:00+00:00",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-8ea00b8c7d4e521575280af2",
+      "sourceId": "ns10",
+      "title": "Customer experience in India is becoming a question of trust, not price - DQ",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T04:30:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQdIBkgFBVV95cUxObWtaN3NqeVlPckFiaDhDYUVGZmFtT3J5SzA0VlM5RXh0UjBUc1ZBajY4YWR3R0NwZ0IxRHpaYUYyV2hSYUxhMHhkQUoxeW5TdDlkNWstc2wzb1U0ekVXOEl3TVZxM09LdWZMNVVHZlR2SFNsNGdKV29zZDJWYXRlQXFKRmRTT2Q4eGJXN1pYWnBfQQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-3342f03fd4be07022ad08e37",
+      "sourceId": "ns13",
+      "title": "- Harvard Business Review",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T01:29:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uWkg2T1NWaEN4U1ItUE9FbXdTZXJudVptVmY0M2JRcGpjS3FkTDhZNEJwc2pUM1o5QTVtZGs5MUpBZldtU1RBc0VUSF9HanM?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-b15f603542e7bdef2a3ab2b1",
+      "sourceId": "ns21",
+      "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T17:00:54+00:00",
+      "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team",
+      "summary": "The deeper cuts: why Exa looked cheap until we ran it at scale, what worries me about ClickHouse at $25B, and why super reps came true and didn’t matter Thursday’s recap covered the news: Meta locking out Instinct, OpenAI’s miss, the hacks, Adobe. These are the takes I started on the pod and wanted to... Continue Reading",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-03c7ce7f7dfd90e7628f93d3",
+      "sourceId": "ns15",
+      "title": "Oyebanji At 59: Celebrating A Distinguished Journey, Purposeful Leadership - THISDAYLIVE",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T16:12:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLU51Rk5hTXM1TnFYSDZ1a2JhN3lhQy1pRURjX3lkSjlMMklJcEgweW5uaTJmR1Bxb1dqY2RCLXJEYmd3MkhZQko3QWVsdTd3ZmtTN25UZ1hjU3FJYzVJT0Nmb0lIZC1VTXhadnFiSFBVR2N6Z0FnUS1QTGRsSWFXVVZqbGRmdWV3SWNySzEzZ3hPODRnY3RmVFNRV3hya2lUYTcwLW9VanRvenIwaDhVMURB?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-2684e1edf6649958e2b7b1ec",
+      "sourceId": "ns21",
+      "title": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T15:00:10+00:00",
+      "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent",
+      "summary": "About six months ago we bought an AI agent from a well-funded vendor. It was a good product. We deployed it, it did real work, and for a while it was one of the core agents in our stack. Today we use it maybe 10% as much as we did six months ago. A few... Continue Reading",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Resmi RSS/Atom (yapılandırılmış)"
+    },
+    {
+      "id": "auto-5adcafd5a34e1fbb7cc4fea6",
+      "sourceId": "ns13",
+      "title": "AI Is Changing the Rules of Entrepreneurship ^ H09AJF - Harvard Business Review",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T13:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb2tNcVFNZGlNelhzdk52Y1czdUYzekdnWEpOM0pDdjc0b0NpT2lJb2JFVXdVc0s4emo5RkJuNkV3b3d3T2YyU1JjNjhMeG5oX0daX0JOcTdyZ0RZdmJoOTdEZHNJYUVfaDR4MnBZRmlJcWNfSVF4Sk5xcEdma2VranVBNmROVlJPSlJteW9GRzFnd0tkZmFPWnBSdWNIVVB1U0RMcF9SVzRLSGZ3a1lhR09SbU5HSEg4Q0kwSWhhYU1LLVMwTFlzc3VqWlg1cGJveWN0TWpQOW9RVVBIX3J2TzIyRXdEZlNRb2dqbjRUZ2dtYWVnZjc2MkJ2V1ZmUC01b00tTnh0eVY?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-f691f76ca7f712d09bcbafa5",
+      "sourceId": "ns13",
+      "title": "Avoid These Pitfalls When Measuring Your Strategy's Performance ^ H07S79 - Harvard Business Review",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T10:56:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTHlMd2tad1BUdVpROHZyazN2TFdWMGtyRzg3T1NPZEQ0bFpNLUxaTWxhaUliWTBXS1VhRXdDaGJCQ1I0MWVZRzNwTVhWYzk2SWR2T0VQbUR0RWVOWVNTQnJaM1FPRkVqUHJFOURVUFRrYkpOYU5LSmZVLXh3eF83UGR3STRyZ2pUS3czYVhHSVY3LUJNVklva3ZSRFF3ajE0b0IyRnRmWk9tMEhFTlNHM0ZUa0o0dzhvbkZtOEJGb2praUJySmZTeHNHNkRfdkJwalZJMHRYQUNuaEFYdkMyeVpQY2JURHk0OGtvVGpoUWJyalhwMEQ3THJUX1F2c3RzQ3hManZWbFhCRENyQmxDeHJJcDB4TEpxV2lQb0p4X19uTDBMQXJla0l6d3BDanBYRVF0azB0VlkxbjA?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-7975ec69811d628f6980df6e",
+      "sourceId": "ns13",
+      "title": "Subscribe to HBR - Harvard Business Review",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T10:08:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNbGVqMnp4MjlPSVBOQ0xQTnhNOVRENm0wSnRBSXNPUlh2Y3lBZ2plQVNaMUFfaVZGU1o5SGRIQjhIV1UteHB1RFJ3ckdwRjNUNGswcVhyQkRQU0p2ei1QanFpc0xnYllTMHNWWWh1UjBOTkNpTHJUTU13ZHJ2b2kyaktQaE1mX0pNUkpzRERIRl82MVNUWU15OFlHVWJhbVJKUlZveTI5Z0JXWklPMFZlTndLUmcxc2FBYmtnRXpWZTZOT1FRQVhBYjVraVBla0RhRUpyTVlZTWxtWnpqSnh0LXhZRGJBbjdLcU9YZlpTd2VROEVnZFhsSV83akVOdlEzUGhiX19ZbTI1Rk8wUlJPUlM3S2o3d2Q2eG54T0x4d3E5bVpJdlR5eWlOUkRMdGZnUl8zQ2hOQ1hxNVBDRWFZbUJkVFVwU0ZIM2d6RHdMLV9rQ0psc09xTlpxMlZsQ0Y4Tm1wa0Rsc25SM3NvY0czX2Y4alg5RjhWN0FjeDVmeG9rVWRmXzk3cVRONTlWdUJXS1RjWld1Zl92dHlCVkdFSGtaTG1hbzhyZEVvQWhSQS1NTnhEaVlKUDZXaXowbmc0Si1wb2VXSURRYi13cUl3aGl6Zmw0eFZVRzJUMnpjMHU2bmtxcG5CRUZTRHZ0bEpfU1FCdGdqRFc3d0wxaXVSZzNhMHZUaVYyUndOZGxqMlVMaXFjalkxMTNWNHBsRGM2NFlFc2xR?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -53,36 +461,12 @@
       "provider": "Google News RSS"
     },
     {
-      "id": "auto-54b111554b536b9ff3922cb8",
-      "sourceId": "ns17",
-      "title": "- Anthropic",
+      "id": "auto-8a98df730b52562946b49454",
+      "sourceId": "ns13",
+      "title": "Growth Through Acquisitions: A Fresh Look ^ 96101 - Harvard Business Review",
       "date": "2026-12-20",
-      "publishedAt": "2026-12-20T09:11:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-94411b78a789c51ac038240d",
-      "sourceId": "ns17",
-      "title": "- Anthropic",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T09:09:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-7cadf06b65e4ac08b97a42f0",
-      "sourceId": "ns17",
-      "title": "- Anthropic",
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-20T08:25:14+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6WXJxdnhvVmlyaG1KLXBVU3lHWmcxMkNXSWh2dDljckRfcmFlSm4xZnhSTVl1WjRJVDBRd1hTVkE2WG9uNnFLV0h3?oc=5",
+      "publishedAt": "2026-12-20T06:48:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVmlZUDM2SlYzbHJXRk9sbHNBWi1LX3YyVVBablhPLUdtSkRMeHRfQVQyY0JxckJKaE10dWhHSjhwX096VmlEdC03NUkwZDZPdU9zaTRYLUlxWk05RGd2cjJvRHpSTmtTV0xMRWlMLXBSWTZJQVAzR1VGNncxaXV5M2ZXMnA1REgxTGFiWXJCeUtyNmhNczFsdzd2UGh4REZ6UnE1bE9MRHdYeWNKZzEwYm9oQW5fNU94QjJhYjJkbUxlTmJYOEJMaUpmRE9UUlNma2hnZXctWjU4WS1TT3JRc0tzVG56a0xWSzhrSlZxSWNDN2N6RkhVdkNaQQ?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -179,6 +563,18 @@
       "date": "2026-12-19",
       "publishedAt": "2026-12-19T20:51:53+00:00",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qQlNET3lBTEpfY0Q4aDd6QlVXWGpITmNrRkRMOHA1S1ZOVnNsTV85N2xnbWRXWWNRcE5aSnNWRFN1aURxOXhrX0lhVzVOU2Z0a2dqaHNvY0E4emExY1Q0WVU2ZThQYUhiSGdhZW0tOHdIX19OWk5n?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-43b066e0f0182c21f700e8d7",
+      "sourceId": "ns12",
+      "title": "Personal agents Connector for Intercom - Intercom",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T20:09:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtLTdOQmI1RU9FeTJfTUl1ZDNQd295RGpzQWItOU54TG52NFkxRWtWdHMyWGp3bUw5MnYzNnhQdVVQeFJvYUNaeC1mcVJiZTBWQlE2NmpUa0pHdGp6RHVCc3lYc1FUZXRuTWw3ZlBLWG5QQQ?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -377,12 +773,36 @@
       "provider": "Google News RSS"
     },
     {
+      "id": "auto-0fd1fea7d3d9aa1d40c3f252",
+      "sourceId": "ns04",
+      "title": "Quin - Vitally Help Center",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:40:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43TmcwYUpCVGg1WGhlWUVnOUZ3RGk3ZV81eVdybUZ6bGhtMVlmcmR3QjY2OXRDWm1nSUstR21fVkc4LWV6TllsSkVmQVpEUFp5R0w0eEszUFdrNF8xZ1E?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-497a009edb87c95d347aace8",
       "sourceId": "ns12",
       "title": "New & noteworthy | Intercom Apps & Integrations - Intercom",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T22:13:25+00:00",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmduSTZ5MUFhZE9KN0tFeFRoRFBZRmNzZHZ5YjFJTUdFLWlHeGFlWFpRT2MxelhEMlVEcERISFNDMUkzUHdxNksyUmJTZDBEXzVKYXJFeml0cndVTnZnakxyU3lBV2taX2ZHYlVDNDlRcFJfdGpYUU00UTU0b3dJZ3QyOWFSRWlkNDdmQUFlZy1VZTRqLVZkcWhGNA?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-f41c37d01cdc17a81a7bbf51",
+      "sourceId": "ns20",
+      "title": "Leading Confidently through Disruption (for QSR managers) - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:24:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTFPVTktQTZYdXVrUnVQd0hDLV9CaEk3UEM5VmFyemkwSldvS1V6aTNLdmVOU2c4UldwdG1WZnVvQ1cxcDNxWkJYcmR5dURyOUJEX25Yc3NWMmdCVmNLdzhXc3B2Z2lKTkJQWnk0SWVjb0o3ZkZnS3RTeTJvbThMOGRwS3FicFlET0RzMzgyeGx2MlU?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -431,18 +851,6 @@
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T19:27:09+00:00",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wUU1zTmg0LVRrekFrRnNWTkFab0dFSDhuYjlDZnc2eEFRWWZKX1Y4RUN1ZTFLcWMtcXZ6WnFzVUtKQVhjSTlHWGU2NFBEWGM2ZmM0RVpNeV9zVkl4Z3VvQ1R1a2c3NXJyZGppaWtWSnFtUQ?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-3342f03fd4be07022ad08e37",
-      "sourceId": "ns13",
-      "title": "- Harvard Business Review",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T19:24:18+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uWkg2T1NWaEN4U1ItUE9FbXdTZXJudVptVmY0M2JRcGpjS3FkTDhZNEJwc2pUM1o5QTVtZGs5MUpBZldtU1RBc0VUSF9HanM?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -521,6 +929,18 @@
       "provider": "Google News RSS"
     },
     {
+      "id": "auto-ae14ae1730abe2ec659d0c51",
+      "sourceId": "ns26",
+      "title": "Martin Splitt has left the Google Search team - Search Engine Land",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T15:43:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2wwVjVEbTA1enMwUUFuNUF3SXg1ZzNjdWI5OWxLLV9XRGVkdlVMalE3bTFwdzMzUFlJclNjQlFzV0JwQmxkdXd1R2c5UHhnU19sUlZKUWJ1SktNVElkN21UUHdNN1ZidGxTbEd0b2lhNEtnMWFtdmloVTJKZkVwRTVCOHNyV3lW?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-df7b3715367235c4795e7391",
       "sourceId": "ns13",
       "title": "3 M&A Earnout Traps that Can Result in Litigation - Harvard Business Review",
@@ -563,6 +983,18 @@
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T14:08:31+00:00",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rNkp6bkxpLUV1RGFMRlZUWDRySzJud0xTU0t4cGlwTU9DSk9ndnVEZ29JYlhvRHRqbHcwcDNPaTNIM2drV0YzbUJWV01YeWZscXM0RVd3RWl4a0ZQR3puVXFfaUc5Zi1vNU5TYm5tbVI1YWlJTXF6Y2hzMFM?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-6c5022e3b525ccdb07fbc14f",
+      "sourceId": "ns26",
+      "title": "Ads in AI Overviews: What you can and can’t measure - Search Engine Land",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mdk1RLTltSWh6aHhfTzJMSENkZHMxa25mbnZrZzJFRHRHS1BaUlhvTk9wTkh2em5MZS1lUFZYanNrUldwRExxdG5ZSER6ekp4N0x1TU1rVDdnOXE1Tk9NTHVZVlFza0MyWTlGNA?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -641,6 +1073,30 @@
       "provider": "Google News RSS"
     },
     {
+      "id": "auto-e90519e5139a9f023f061815",
+      "sourceId": "ns19",
+      "title": "Your 2027 Guide to ISC2 Certifications - Coursera",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aV1k5RWNCXzJmTHlqYTQ0dkVyZmZKUkRIY3hZOG42MzB0MUM5Vjd3ZFZXdGt5SGNWa3VTT0JoXzR3YWM2a1pISWJjUnAwWEhLdS1tbV85ZWZxZTVUcThhaXZTek9wVXlL?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-d67cd9c0cb43917d6f1f79f3",
+      "sourceId": "ns20",
+      "title": "Hands-on: Create volumes - Databricks Tutorial - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXBZOHJ1TTVXbk1POUJPLXBEN1dQRDFDVC02eFdUa3VaTGZfYURVTEZIMlM4LWVoSUtMX25CWS1tc25MTXBDeUtrR3NYTVZJT3N0OVBpNXRGMXBydGxxNVZPV0pQbDhYR2hLLVhzR3dTb0lja2lxMzdscy1tMXowMHlDM2lyUGVCRGZMamlwX2NYWlNpdzZRZDdWM3BKZlJKSWx6dGF2Q2pzRXlKUEZmaS00dFc1Zw?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-d599e75ac49ad71170fc1184",
       "sourceId": "ns19",
       "title": "IoT Security Certification: 3 Popular Options - Coursera",
@@ -653,12 +1109,48 @@
       "provider": "Google News RSS"
     },
     {
+      "id": "auto-d3d5aa3e583c25bbf27707fa",
+      "sourceId": "ns20",
+      "title": "How a connected mindset drives systems thinking - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmlVY2EyMlNlY2pJb2toaldsZDNnTFFpVVdBbnNvMjVGME5zbGs4b2kwanRHRDNIT0pfamNJOTg4WEVkQ1VhODRKbHhTTm1ha3Q1cUYzUm8yZExhbDZLUEFwalFoM05qVmRLRGN0WEtrQ1NIYS1wNkQxX25DdXhLU1RfRjZzal85Zlp4M1h6cUFVaXBVM18zWWxGamwwXzZYSGV6LXc5bXZteGdYVzB3?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-d27841a3741365e9c5871a56",
+      "sourceId": "ns20",
+      "title": "Compute policies, disaster recovery (DR) and CI/CD - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHRCaE5nUU9Hb2tXMjJYMDNCa2o5anFPV1JFWnFyXzhwOFRDS01ndGpJaUZmeldFbDA5NThOS1FudTdhRGxpdjVIWVVHajJ5YlJ1VERQWTI5dkthSDRRT2xDZGE4VUhnVXl1dXNnMnMxY2ZCRnJzbEFfakJRVmdmTlQ3ZVBHSVZYVVd0MXUyYWVfYXhvUDJMV0taNXEyVXV4Z3NGSzUzWEMzSnBjNW9SOGE2dUxfMXJuX0g0cTROdGI5RGl0ZV9VQWdLN2RWaVlE?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-d14a3c5162638bb8b889b949",
       "sourceId": "ns20",
       "title": "Hands-on: Time travel, log retention, file retention - LinkedIn",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZ0IzQmpkRHQ0RzFpRWxueGlTQVpPMWhyTjhaVXA0NFFtR2FVV25qbmlCTDhTRkY1MHYtLVU5MWpJQTlXcTZGMEVsVHdiaGV6c3pKV0hHSFNqUzRKczcwYVIxb0RZQl9KVjRHZ0JQdFNFTUJiVDIzaEZ1M0hNaDcxcVRya1ZXQnlFUENZOTI1TFlNRUVmZ0xrUDBFVnhhdzVYUW51QmE2Yk1zWEh0LTJaRjRsVU9KQ0ExSHpPcVBuVC0taHdTc1RjVGd4bFVGQXZYWkR2Y2E0bldCSmNpUWtlalczMEthRWk5WGtwTFVibDFlS0dkekVUTFZTWU83TG9yWF96LWFFd19FQ1MzMVdHY0xpV0V6N3Z6NkVnLTBOalNaMFQ0SXp4Z0c1Vm42Y05IZEtZ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-c5205e22596cb33449c2e959",
+      "sourceId": "ns19",
+      "title": "Finance Certifications: Elevate Your Career in the Financial Sector - Coursera",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84UVRMa09MV1N6UXNGNDFtdGs1UzZzZXRZTFFQWlQtR00zeTctNE1KSEo0d0E0a2NHVnUtRFZydHB3TTU3S0QyX1VLVUM3Q3g4MEI0czEzcVZzNkFSODFWWi1NN29jTXc?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -689,12 +1181,36 @@
       "provider": "Google News RSS"
     },
     {
+      "id": "auto-9e93bb4bbc4eacbc8a291bed",
+      "sourceId": "ns19",
+      "title": "What Is GIAC Certification? A Guide - Coursera",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESXYwVVpFUmZ0WjR0VndfZmFVWXpyRElFRWNuZnF4RjhQQzMtS2hsTU0tYmFfWWh2ekFpaElOLUtxVUgtTVQyTjlHdmN2Rm5YcFZyS2RITVV0U2U1clJqb0FtdFZ0T18wUmNQN1VmTHVRZmQ2dTN3?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
       "id": "auto-944f13cf47a51f3fc5d9532d",
       "sourceId": "ns20",
       "title": "Hands-on: Databricks warehouse console - LinkedIn",
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRy15T3lrV1lyRm9VbTBKM1Vtb3dXWE1hMk1zZ0xDTkU1c1VwUTZDYVFVYXoxRGlJT0t6UUpHLWFCdjJ0YkRjeU51bm5MNjcxXzBZN3RYclhyRFZUTE96Uk9qQWdFMU1PMkQxMlJsYXNONjhKOVl4ZGlHaVhKUHNPNVZWcWpQelppSnE3WjZqOTFQNHZqTXl2U2NNYWlLV1NiZDBNcmZUMk84RURvUkZsQzlxRl8wa3dNcEs2bjZCcW1sRXd0aWxidDBtcHIzVzdVaXowWmhTb0JwTE9VSmdEN3JTampUMGY3RnlId3ItLUtydnhITHRXZDF1eVJfbUt5ZDF6R3dmdC1Sek9tWjFkbVozREtvVnMyZ19hRjdReS1kWmc?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-92cf95099c4ae989ef366058",
+      "sourceId": "ns19",
+      "title": "7 Popular Data Analytics Certifications: Your 2027 Guide - Coursera",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53UGZPemZZZFl3TUVjbmtJZDFNd2F3N3RZSXFLTHNNRHQ5c2t2TzBoTG1yMUJlSUpvdjFaMnYyVXZDcVhqcmJCWVRVRi11RGR5ZUdkY29ROW9CSUZ4Ri1MSDc2enVydTVqejJNOWFOdw?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -719,6 +1235,18 @@
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPem94a3RBdnlqckxKb3VYeEtVTW56ZVk1Uy1KZmlLZEtiREZkcnc3UEJwWldqZjdQZ1N4VkRNNU1ZcHN6eVZiTTVPVHpiVXllcTlWblZMOXB1c1RxSjNlRF9Cb2dmV3VDU2FvOEpZRm5WaWVnbzBRZl90UzNUd1JqcEJsV3RzajU1WDhYVHdHOXl0RW42M2FQS2ZLTUxrRW1IRHhTcHhGcjlrWDl6RUVIblB3X0g5bWFrd1l6UEhuY1N3cFd5NExnS3ZLdkJRcVo0dWdLb25hazQ?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-7d0720f636cb1770672e8362",
+      "sourceId": "ns20",
+      "title": "Hands-on: Create new workspace with VNet injection - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXVXZGY4aDVSTXZZRDZCVTdwWGdDSjYzeTdsdUdTWjZDNGMtSExVMUJBb1Q1bTRPaW1PbFhKd0lTWGh2OFdqUjB4YW9TUXA0Q0RoZlgyRU5fZERmcHp4elpneWVVQjJ3aFBxS25CQl9ibk5XbmRrWVpSakJaRUE1RmxKanpVTy1HY3p1Q0k4UGdTcHpmVmNUa2hYVU1tRW5uNS1fbDk1bVFvUE43SHgydl92ekZkX2pKQ0FzZnJneHo4eGk3anNURkZYem9RN2NrTEsxTzlaRFE?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -803,6 +1331,30 @@
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYVZ1N2xxUkREelFWRHpfZUtYay1jdHAwWEdpbnFaYzc0a284aEdzeWlueUNZOWdDQWhjMTc3UTRBSVI3TGliUTlfWk5kQk5qLUxqU2dWN2JaMXIzeXgtc0JvRmZLT21teDZ3eWs0alJVVzZCRHc5NjI0OFdDdWhlajlDZWEybnZkYUFSNVBNWHFWR3VLMWVLWnNUTWJfUjlEX2pmUG8tZ1cwTFRjNVRSaEJYM01TQUk?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-13d023e3ce62dbef86b12652",
+      "sourceId": "ns20",
+      "title": "CRM and ERP introduction - Databricks Tutorial - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZ0JZYWVYZXpRa1h6QTNlbzhnUDFGR2w0Z2NORzZScGJKLS1pd2JnQ2xzWFFsSDFfcnVsUzNRemlLOFhqVU1odzFWQzJSajE4dHVyZmVFRTJvMWQyOEZuN0FSR2MtS2daalJiOFJWdWVMbW9WeHFmQ09VWnc4QjFWOXFWMC1UbHNhSFpkVUFIVXBac25nRXVkVGVDai1IVHNydUMyUW5iUDNCVnJILTZYSEt1bGhVeDMxaU9tNzRMdWtOTnBlQWJxLXJHbE9kZHZLZk1ZNW9udUFfclVwVndMUXB6cG51dzJ5V21OT1kyUlhhSkYxTDlma1RxYUVwSnhjekkxTXVEMXQyY2VE?oc=5",
+      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
+      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
+      "priority": "Okuma listesi",
+      "provider": "Google News RSS"
+    },
+    {
+      "id": "auto-0ca134e7a6f2caf9949f3331",
+      "sourceId": "ns20",
+      "title": "Recognize the mindsets shaping your leadership - LinkedIn",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmxFZFNPTVI1ZWZWZkxzcW9xZnNybVJQN0lhdDExSFl5ZlZMcmxKakRqWjhrVG1samVtcFJuZkttMmhrQUdDaERqdzBkTDA0UDBuNGZLdzFKWGJlSFpCZS1CWkJSVVZxR1p3b3hkOVpnZ3ZweW5iUUk1NFJSOXlwb0tIbnE3SUNOTTJjZ0Z4ZHE4WTBETmQwckxQMlNuVW5kUlpFUzBJV2NWdmVFdkE?oc=5",
       "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
@@ -2333,18 +2885,6 @@
       "provider": "Google News RSS"
     },
     {
-      "id": "auto-0fd1fea7d3d9aa1d40c3f252",
-      "sourceId": "ns04",
-      "title": "Quin - Vitally Help Center",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T20:01:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43TmcwYUpCVGg1WGhlWUVnOUZ3RGk3ZV81eVdybUZ6bGhtMVlmcmR3QjY2OXRDWm1nSUstR21fVkc4LWV6TllsSkVmQVpEUFp5R0w0eEszUFdrNF8xZ1E?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
       "id": "auto-648b317c35d58c7985713ff2",
       "sourceId": "ns09",
       "title": "Why AEO requires a holistic marketing approach - HubSpot Blog",
@@ -2583,546 +3123,6 @@
       "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
       "priority": "Okuma listesi",
       "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-0b03120863d2ab8410719d1a",
-      "sourceId": "ns09",
-      "title": "LLM citation volatility: What it tells marketers - HubSpot Blog",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T16:58:27+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RVFY2V05pa2NoWW1RRnAzVlpITldGX2xuM0h0RWIzb1dnZ2FQLVExY3VJSkk4djBfdGx3d3NnRFhMT1U2R1pOWlFXTHhaUkZOejhPam1ibGJ2bkx1MzBsQmdxRTR3ZWU2LVE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-2585083d7cd92b5f53a048b9",
-      "sourceId": "ns20",
-      "title": "Practice Exam 2 for ISC2 Certified in Cybersecurity (CC) - LinkedIn",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T16:01:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEpSWVlXdkJQZ1hFWHBxa25PQzFNWVdlMVdEM1VhUzdWZ0trczN2a3Y3UUl0aTNrWkdlZkQ3aHkxclR4a1RrTWNmdU94emtLZ3hnT0pqWXhxNDU5aDdyNnlvQ1VQX28teWVvRkRQZ2VZNFdhVlVxQ1h0QnJYcTliQUVZWjEwcTdjblI1WThtVmpkc0NIR3hWczlqRW9xdw?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-59f29a5782199770e2b6677a",
-      "sourceId": "ns17",
-      "title": "- Anthropic",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T15:35:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EN0EzaGpNTTVDNk9MX09icVM2NExuS1M1alFVeHM5LTl5VVU0R0xTanFoYzBmcmlwSWt3a2hqWTcxR1UyMzRuc3ZyY0lzdUpqeUo3TEtHWU9tbUQ1NmJWOFdiZ2pwNkU?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-9d5a6f7f93f7261953d21483",
-      "sourceId": "ns18",
-      "title": "How scientists really use AI, according to new data - blog.google",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T15:21:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-26271b4147d35cd7086f204b",
-      "sourceId": "ns21",
-      "title": "SaaS May Be “Dead”. But B2B Software Is On Fire.",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T15:00:14+00:00",
-      "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire",
-      "summary": "The public markets spent most of 2026 pricing B2B software for a funeral. The selloff was real. It was triggered by Anthropic’s launch of Claude Cowork on 12 January 2026 and the industry-specific plugins that followed. The S&P Software & Services Index lost roughly 25% of its value between that launch and late February 2026.... Continue Reading",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-ff7a5f85bd7459dbf08a10c8",
-      "sourceId": "ns26",
-      "title": "GEO captures demand. It doesn’t create it. - Search Engine Land",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T15:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvN21WOG1KY2FEOFNvcDhJY20xaVdqUFc0ZXBRcDhZUjZWaHh0Zk5seW1Vazl5U204SW9FaFU4UjVFZDViN1RkR1hvcHp3cGRkekxrN0llWjZLYko4T3JXQ0g3Q1lfUQ?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-b6634b94f98de6f8538d5785",
-      "sourceId": "ns22",
-      "title": "Part 0: From Bits to Outcomes",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T14:59:44+00:00",
-      "url": "https://www.gainsight.com/blog/part-0-from-bits-to-outcomes",
-      "summary": "From subscriptions to the Agentic Economy: Software now does the work. The defining shift of the Agentic Economy is from shipping bits to delivering outcomes. This series is about what that shift does to a software company from the inside, and what we’re learning as we live it. Start with the economy we’re leaving. The The post Part 0: From Bits to Outcomes appeared first on Gainsight Software .",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Siteden keşfedilen RSS/Atom"
-    },
-    {
-      "id": "auto-308e2b5613d167884c403fde",
-      "sourceId": "ns12",
-      "title": "Configurable subject line for CSAT (conversation rating) emails - Intercom Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T14:26:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXpHYUtUUU5Mb2lad0l1ajU2WFFyRWhTOUZVTWhiaEltcG9YUzZyTWhyOUlscmlST0szNWFyNHRoV0xBdnZrUU4zYkJZYjdBM0VoWVJ3aXhjRTlSMkZCaFFYMWlSTmhISWk0S1I1dHB1X245RzBhQVA1V0NuOTVsaE5QRUMtSHRlTnBVZTB6ekt2Q1BBVG5NV2R4dGNzYW1KV1pDcTJOc3JZTWlnbWhIY1dqclF4T1p1M2c4?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-92529033b86dce7d625e450a",
-      "sourceId": "ns13",
-      "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem - Harvard Business Review",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T14:16:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNek1NcUJ2NzcxeUlDc3RvVHJxOFNpWlhlV3dKQTJPcks5X1VxdW82S0g5dlctVXF2Yk9KdXNDVFJhNkdqdzhPX1dLUmUxWnFwcjlQWnpISVl0NkpFakFPZ1hfRjQxN290OGpDanlCOHQ5bVg0S1pJV1VFd0dVMm4xaE81ZWY0b1VUcUtOWA?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-512f6dc5b60068703048e79c",
-      "sourceId": "ns12",
-      "title": "Mobile SDK: let the host app know a survey is waiting (and whether presenting it worked) - Intercom Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T14:03:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEw3eW0wVU5zLVVJVFhTM1RzZlRkLW04TGQ1RTZUdTdLc1ZxTVEyUGlkbS1qNWxUWnlLU2lQVUFONlBieElkOHBmY2ZPeHBaZVhuQ2E5ZXpDYXA1dURuSnB0ZVFpeGZDU3FuRTU2S2NYNC1SVXFidy11MGxpRFE1UjVYTmJxVXp4QnBFa1JUMlZmamRHeVRzLUtRaGZHMTcteEtHeEk1d1FvMVd3WWNOZ0w1R1BiV0t4dFFTNTM4YUg5SThBZXpR?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-4e752ea1df60652021997cfd",
-      "sourceId": "ns26",
-      "title": "Why falling organic traffic doesn’t mean SEO is failing - Search Engine Land",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T14:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUE0yelV6RXlTSXZyTld4RThFamVuZk5YaUszUlhOYzJJTFU4aEdaMlBJZTZic3g4VDVfbGtlS0U2ZURKY1hxVHlzRi14QmIwZGVtbE9NNTl0N2EzOU84TDVSVWtHeFlSQ21TelVxdTZ1SGNYbkhQQzR5aTJ5dHkxXw?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-3614bd54550e486d68a7dbd0",
-      "sourceId": "ns12",
-      "title": "Search filters: Add \"any assignee\" to teammate assigned - Intercom Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T13:08:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnREM25udHZBTXFLVmhmZzFKMmVONlZuNWhwRHVMUmNjcWEyV2lIQVdqVnJ4NU5XUDJsc2dVcXhxcjNHS3ZLRUo1MzVhcExPUklzRWY0RjlLNWhBeVgwQ1VDb2VYUkdtOFo3c3poVjBHd0QyZTlBWmF2NDd6aVNWcUdoemJHSzVoTi0zYjRaempWU1R3QmNmckFXOA?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-093120a9a7a10f0da57a5d12",
-      "sourceId": "ns21",
-      "title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T13:00:05+00:00",
-      "url": "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next",
-      "summary": "SaaStr AI Annual 2027 (“Agentfest”) is May 11-12, 2027 at the San Mateo County Event Center in the SF Bay Area. Applications to speak or lead a roundtable are open now. Every year the same thing happens. The best operators wait until March to apply, and by then most of the agenda is gone. Last... Continue Reading",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-d35d90712a61b78ce229cda7",
-      "sourceId": "ns26",
-      "title": "The new PPC job description: 6 skills that matter most - Search Engine Land",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T13:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFFVNlJsa2h6cFlVclBSTGVFLTJMNXFsZWZaOW9XUmQ1M3dadHNkdGNDQ0ZrTWt6MkE2cGJwa29Odm1rYWJoUEFrUXlJNm5ZWVJpZDBuN0owbmhia0pZdGI3ZThMUENjNkcyc0dJaW1oOGdKVEFBOTdObnZqLUhmMjZ5aTQ?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-b17a283a6c34c99776ef292a",
-      "sourceId": "ns13",
-      "title": "How Chatbots Can Build Brand Loyalty—or Break It - Harvard Business Review",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T11:46:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmRxREEyLVg5UHo0QUI0dWVpQlFZRklSZDhldk85MjBxdEVDLV9vaDdVOUNPaDNlWWFWUmk5WVFmSGM1eDZTdXR4N09zNlU0cnlLbC1uUnVidHcwMXpZX3JYT1Z3ZjVnSHhpRVhyMW9pUU5RYlg5RWpXcTZ6cU9zYnZoNjdvZVE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-388961a340669df548b96aa3",
-      "sourceId": "ns10",
-      "title": "Intouch Insight Ltd. Moves Higher as Attention Turns to Customer Experience Measurement - kalkine.ca",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T11:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1ZLV3ZpOGJTUm10ZDVDUzdvVjBJemdkdmNDVUxla1dnUXNfVk1HazZ5YTl3c29RREFvUTgwODFTLXNmR0szUFcwb2g1MElBajV6MDRjNjFVc3hvWm1uWkNsTVk0QnpiVlc5SE01VHhxT09IYUxsak1rQVVrZnoweG5vX2lCdE9PMDRtMnpycVhYNVFROS1xSFlXY3hMcDYwN3ZOeXNBZkVoRlk0bXlxd2k4WGliSUJiaXRVc0ln?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-6af04ae469f19ffb9f46b933",
-      "sourceId": "ns08",
-      "title": "[Offer] Public lot - Shopify Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:39:31+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGNfbWUtOUM1d2xkX3pLMllPZjlqeV9MZUdvbHQ4bzQ0ZkkxZW8tUkRIS2xlNFFYb3JDUS1rZlFKMmRGMzN1S0YxMmF3QjQ2WS1oZzFwTXRpUHRDWE03Y0hkcmp5Zk9vWUpOdmloVzA0U3ZrRkhTcS1DV1kzYURiZGI5ZmJJYi05TUJ5Rnl1X29nMFl1dTJXRFN5eC1mbUFxRjU2TThjY085cXE3WnQzMEEyN09wbVQ1UUFvb01iOA?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d2ed2a8b2c6492737136101b",
-      "sourceId": "ns09",
-      "title": "What is an API? - HubSpot Blog",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:33:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82eGlKZThaZHZtWHdka0JIMGhsMXY3SmFaalhmWTdaRDRIV3BiZVhud0x0UDBKYm8waTlqN1B1enJsaXp1VzZUNUZ2cTdnMlRjeXJSU3cyQ3NLTkczMUE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d9320b59f3fa9e34962a15a2",
-      "sourceId": "ns08",
-      "title": "Free check: do your blog posts link to products you no longer sell? - Shopify Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:05:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVZZQzFRWEZ1aW1rQVFMRVB4VEYyOWZhMjRzZmx5Q3diYVcwQjNLRjZGczJoZkxHWndBMDA2eDFHT1ZqR0NpWndPb2lPRmtNMUk3QmxXSWpEYmplRkc0MmVIY3NSX0xodE80ZzEzd3dKWThSdTNYOEM1SEpqMU9WOFNuUHpRaDJNdFVmTDNROUZfSk9wamNubXFQMzZtamwxT1FYTmtTWQ?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-eb101e180527a4bc994568bd",
-      "sourceId": "ns19",
-      "title": "Systems Engineering Certifications: 4 Popular Options to Consider - Coursera",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kam1LZy1WTmpXYzZPS3A0cDJYOW9EUDRjTEZhcGZINHVyUWllUnlfTU1kVjFiVmVpVXVvcFpSWExLQXB4anpiajlDVTZEMlBVNFdleVAzY3pkY3lmTkw5YmMzUFFVUUdoRk4tNzJEQWlEZjBBcnc?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-4e8d7ac29fe69b03c9dcc68b",
-      "sourceId": "ns16",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-55e341d887e087c721997ed5",
-      "sourceId": "ns38",
-      "title": "How we grew from $0 to $1M ARR with LinkedIn, as a two-person startup - LinkedIn",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T07:32:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS29PeWZlOHhsMkFwal9VU1Boa3lOekpFdmdWZzRwY3NWeEZ5V3ZuMTg1U25qMWc4VERROThVQW9JZ2FRekhLakt0RWExN2xBSlU2UTU5RUFqd2xiUHZqZHJNS1g2bnJjOTNKdjhpNVhwZmItbzZIVHdxVnA0YTdBMHdIc2pzTkp3cFp0NVZpM0I?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-12f0f6af1c630026069607f5",
-      "sourceId": "ns15",
-      "title": "Developing Tomorrow's Leaders Today: Inside Cleveland Clinic's LIFT Cohort - Cleveland Clinic",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T06:39:25+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckpMbWZNSThuWDZUN2NMLXRCQnRHTTdsemhpOXoxVGRiNDR0d2xZWUdOYmNNcEtreFJBMU92ZlR4dHkwV1laSTRKMTA0eHJFMTBScXg2OElzd1I4SHQyM3hCUXotZWcxM1A0ZHJJVG1OeEhRQldIcmVpMnIxMEZEUXNEZzhBZ0FmSGNWX1J6Uk5tTTV3c2pxSWlkaGhHY2JQUkliQXNCeV92QlVUdVE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-297804c941d40c1c012f72d7",
-      "sourceId": "ns16",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T06:00:00+00:00",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-58c9bc0763686479c062a71a",
-      "sourceId": "ns12",
-      "title": "In the “Pull data from Salesforce” section of the Salesforce data screen, when I try to add a field using the +Add button, I get the error “Failed to sync field: Name can't be blank” and am unable to add it. - Intercom Community",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T02:27:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQeVdJM3hhMTJJZ2lySFVCc1ppb2VISWNNdVpUS1VZSnVuNkZIbDRXb0pJUzdfS0VfaHhJOVBma2hoVDlxR3lQSmpmdV9mdU1jb0pwUXNYMmctWVA4QWpnUGN2Z0dZRWl3RkdrM29vdk53OGIzdm1odS1jTVZ2ZHJsckJIMF9wSkV6OUhzVktLVXhWTDFhTl9ETW9RS3RGWXhKVGxETzRDOUMtdXRCa0ZfN2twV0hISVdVWUpvUkEyRlBlSmxpOGJxYnJnVkg1RkpieUk3NXhHb3N6akphOWhhTVhQUFI4OTAxcm1xd011Q1laMXJTOGVHRWVPWXdRU1FuY3ZHd2Y5Y1BSc0ZwMUU4V1dPTVIwSERQZnpRcWp2Ulp4NWJNUlRYMGpGNG5CcHBuYklXbnQyTTZYck5EODVZVGxZZmNEZ0tDb1hQZFFpYUZQWUhYTkFKZnBtd294bUpsUTY0QWtR?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-013978d2df104d4b56dbb318",
-      "sourceId": "ns08",
-      "title": "Securely update existing customers with Shopify Forms - Shopify",
-      "date": "2026-12-15",
-      "publishedAt": "2026-12-15T00:42:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1RTU3E1aHNLLURjMW5OTk4zQWV2MUV5ZTE0Sy00Zkg2THFlWnZFSFZKS05SLWVoV3pWZWZMNVJYRE0wNThxVzVDMFRHM2dEX2VhOG90WGp6S04yb2hFdGY0cm90NkRlaFR2Wl8tZGJoU1hDTjhwTWFWeXJOcnNkU09VX2l0Ul8xcXgycXVNMFJabnM?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-949d1c6e9fa782c617ce15af",
-      "sourceId": "ns17",
-      "title": "Social Media Disclosure - Anthropic",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:44:25+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGd3QU40MnFObzkwY2Yzb2pjd2NoMDZrS2c2X0t4TEtQa1FsRy1lME8zd3E3Nl9HdDJZclJuSzc5TTdVN2JkZjg0elZ5eExPc203NFRKeUl0U1U3R3ZadnppQk9KdWk0S0ltTUd3TEFXMG9jRFNnTm1EVU5OTG9PdEpGMA?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-ffe77c4fadcc76808c14ab67",
-      "sourceId": "ns20",
-      "title": "Introduction to Operations Planning for Supply Chain Management - LinkedIn",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:30:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ3daZm5PZzJVdlRBSE56RklENkt0QnRzaGo0dThjVnZ6b0F4T3ZxV1dPaUdENmlBa1RLVFZvbFJxbFM1N0NyaHJBY0dpdk05S1Rua3B3N0hRUlVMNEc2ZDcwMkZGN0NoWm9icHNFMmpWSmNrQlBYZFZlTEdSb0VrbVdIMnN0cnRVWmZsYlhUU1FseHZldGJRVVZKeDlaZGctVXNKZUFyQ3c5ODRSZXRGUDBkeDVMb043em1zQWZtYzhCeGxtY2c1VWtrbU1CeE5YbDRaYV94R09IbFFfMi1BeHE2eFRvQmFoRVNRQ2xITzJOWlB6cUp6ag?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d6bc048a47775b36920fbec8",
-      "sourceId": "ns20",
-      "title": "AWS Certified Solutions Architect - Professional (SAP-C03) Cert Prep - LinkedIn",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:30:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkRaOFlDaUxfOElkTXlUWG5OQlg4VFJfZGFRZ0RFd1MyQVRjRXBSSGpHV1o5QlhsVU1lRXVjQndUb1Fkdm8wYlFxdnJmRlZTYjlNcW94R3ZsQ3pvVWRyRExuT3ZTRjBGQzIyX1dvTlJ4Z3R6T1NpNTNLWVBENHRCbDFpM3RsaFgtcDAxWklXdTZWLVpDSFFOWGxEdTNCZjEzb0RoNjJaUFF1MUk2aXJ0aUZtWVMwT0ZHbTd2ZlZrbV9zV29ubWhfZG1KZGJfSS1UaXhuZm1DSklUb3FZVFZxXy1Pb0twSjZRZzhpV2EyekZqZmo2U2laakh3?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-a77d1e3d2e39746daf3ea111",
-      "sourceId": "ns20",
-      "title": "Helping the Team Regain Rhythm (for QSR managers) - LinkedIn",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:30:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmlabm81SlFTcF9SSGRZNHhhOUljUlNKTnAwRWdxazc1bk5vZkZ0TFkzdjlNQXFkVUx1d1FIMnZEQjhsVnNkNHZXM0VUUnUtdW5mYllnREV6Rnp1TE1wN1p0V3RxaFl1WC10dEVWaWxMVFp0S2VYLTQ4b3BDS0dualc1dllhS1RN?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d549880fbf25c32b1fad10d0",
-      "sourceId": "ns20",
-      "title": "Foundations of Entrepreneurial Leadership by Babson College - LinkedIn",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:30:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYXMzOFptQ3pzLWR5U2ZtTko2cEZVVUl4SXNfVHFlVWpCWGlRMnFhOVFmU0RzcVlkNzVMQ3J1T01aWDBQNVAxWTY4WUgwU1A5eTlSUi05TU5YTE1iWW1EOE9jZnI4c3MwVEZleXJ3U2hTVl9KclFZTmVQbGtpWXRGZFp2bUJXYkN4MzJ4TEhveHFzODFxcUhISWt2VDZFa092QVJlNFg0SjBfZGEydlEyRmtMMzNzUzBzdE5rSXVCSzBOVVhEc21UUWFkMUFuektJUzM0RzF4Tld1R25WY3o1dmtjSDBpc1N4c0JzSkhtNVhyLWs?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-561ee476388a3ba81fc8238b",
-      "sourceId": "ns08",
-      "title": "Shopify Product Collection Filters Sometimes Display Incorrect Results on My Store - Shopify Community",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T23:07:16+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3NnSUdGenNfb285U2NtNjI5RnJVRjllWHN2T0JpT2lHVWxVRnFwUWNZZm9xWkV4YWN1LUJNVEFyclRxZ2FudkpXakJpV0JxVkZmZmFWRldxQlpoY2dyYTRJZVVSbThfV2NScF9YeExTcXB3VEtPeksxalhDNVd6ckQ4OXFLREt3M1VXcmJOdUlOdWItcUpWd3pBajllaV91ZE1ScUQ4ZTdNSVpGamhfdEpGNlVidlMzdXRDeTR3?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-336dc5b41321c5ad78da5ccc",
-      "sourceId": "ns09",
-      "title": "Grounding AI: What it is and why marketers should care - HubSpot Blog",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T22:23:31+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42RkJfeTZ2SjJPYmwxUEk4NjE5OEZkTU40WXRtYjExaUJhcVgtN21ON1JJRDl0R0x1MkdnYTdPNTg2ejdhYzI1LXZOZEhMTWx6RFpheEZ0dXBvMVE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d98bbb200ae34b9daccf8876",
-      "sourceId": "ns13",
-      "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback - Harvard Business Review",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T22:20:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNJc05MYnJ4MGtIOG9xS1VTR0RVclM2UUpBYmx3NXplRkZUalFuN0Jic283QWd5S25FUmJDeWNJQzRscEp3dzVhbUl6WEhlamFXYS1hNWFwOWlwU2Q2cmZIRExxN3dUNmtkZ0o3OHRVRmNON1hheWRldFJoYnFucmVwcXZqU0NMVTZfNTh3X3A4dnk2bDNwQ2Rn?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-d958cbe479848266aa1f2308",
-      "sourceId": "ns12",
-      "title": "Ability to whitelist some links while keeping the strip links setting toggled on - Intercom Community",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T21:40:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGE3MWQ2aVYyXzZIdEd4SXJUNnZoSGh0ZGROVmRHRGU4elFRbjZ0a2JiS2J1MVpGU3U1bkRyczVaNGlmSThLUlVobjZ0WWlPZUg4Wmg1bnRQV0JvMmtKN1dqazhvNHNjM2lmc0EyZnFsUndUbDdiekpzSEFtdWo0UmJ6V3ZWNVZCUHQ2eEw2SmlMRHBRT3N5TzlhajFBUThPRVozSUxSVEFNdWdkci15OVJObDJob1ZkemM3ZWc5WWY?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-7e2b1793f2e40810979af71c",
-      "sourceId": "ns09",
-      "title": "How to measure ChatGPT ads before you scale budget - HubSpot Blog",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T21:11:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNFV5NWRTZzh6VG1HR0dzSS1DVkxVTmFySTNINmNaRUhISUZVb2xZV3gxZkgxNzE1TXcxYTFndUZFQXRNYTZVYkh1LXNkMnJyQmI3WEVEbzZCNEtOTDlkekUzQmF2Zzd4bEE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-974ad9b2839a5e5f6e747d1b",
-      "sourceId": "ns16",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T20:00:00+00:00",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-e6e398b99d24fc721a18b279",
-      "sourceId": "ns03",
-      "title": "Your Dashboard Saw It Coming. Now What? - yespress.io",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T19:28:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ESm5BOGNYdURvV2hlUzhqMUt0NGRES3Z6ajFHN3hHbFk3LWV5UVlIclpQX2VxQmhEMU1PSm5FZFJhSzFFSDJ0cGRkekdWd2EzR3Zta3pwbFRuSFI3emM1X3VEcXVmdENu?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-573ded45be4b922b04eb54aa",
-      "sourceId": "ns09",
-      "title": "How to create advanced marketing performance reports in HubSpot - HubSpot Blog",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T18:30:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmJrY2x1WnRYOTQ4N1dFR0x5alZPcXZlQmZWY05Tdk10X0xOTFBCZDdxbzRYTFEtM1VqeEJ1RmtvSzV3VmgwcjdCT1kyYkRQWHNJaUJHZTJJNUgtaWhGaUp5V2FmNVNvS3ZuVHNMLURrSTNma2dNaVFJNHhHOGlvMENpQ2VDNG8?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-53d015a1e6b0732f8261d0a9",
-      "sourceId": "ns08",
-      "title": "Retail requirements in France for Shopify POS - Shopify Help Center",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T18:20:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnJvOW1TNUo3VHlwUGJ0NGhBcDBvTWJiS210UUVpVHRTZkRJQnN3ZERhbEQtSGZ6S3RyZ3lyVnlodjd4anc3MUpGZHlRZnhHM1E3NlpyTjB1Yzd4VGlHOUFRZnlYVlhXZE5DSFhRbmtEc2VoRUNJdk1oV2hpb1dTWVNYNDROREJqWnJnejY5VVhLWUE?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-db0dc8bb8f48915592025c28",
-      "sourceId": "ns16",
-      "title": "Meet Skydive",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T18:00:00+00:00",
-      "url": "https://openai.com/index/meet-skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-07658956d3a447949aaa42a8",
-      "sourceId": "ns16",
-      "title": "Is insurance the answer?",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T18:00:00+00:00",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)"
-    },
-    {
-      "id": "auto-80dc595c58d345b96c2a4688",
-      "sourceId": "ns08",
-      "title": "[Offer] Written conversion audit for Shopify stores that get traffic but too few sales: $497, or $297 for the first 3 - Shopify Community",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T17:56:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWG1INVN2R1FqXzgxUkVOMEdUNFhlZ0hpZ2MwQ3dmd3NvOXNTcGI1RUZjUUlfa3Vrblp6SUFJMC1KUmN3d1RxekZtQjlfQkFoOWZPQWJLWEhidjBheFBjLU5yRmJjMkNjdm1IbUdUbkxiMm03eHp1MFBYODlTSEtDZk9MYU1NZWJHaG9vN1gzQTAxSzJGei1DcV9oaXlaT2M5ZDNzX2U2NTJIYzZaOGFvU0x4RFgzLWN2TmU1S2RfcnI4dFFBeG9ucGV1Y1V0aTVDMGxDRUIzc2pZZEwzdnpPYWVIT24?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-54a5a9075219cbfd80837d04",
-      "sourceId": "ns13",
-      "title": "How CEOs Can Tell They’re Losing the Board’s Confidence - Harvard Business Review",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T17:49:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWswWi15dnV3YUFyR3F3Q3hvS1N3Q1FuNUpXZngyZjRPRm1remN0aHFGQzh0b3RKd1lQUFlUenFPSDdNVEkzZC1PeUpJd050T2hkS09uSHkxZXhwUkFGeEg0TW5tYnNFbG1KdjBOVDhWbVM5U2FvN1BDY0s5RGNFdS16NA?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
-    },
-    {
-      "id": "auto-5ac48b81e2b8e89af049c3cc",
-      "sourceId": "ns26",
-      "title": "70% of YouTube videos cited by Google AI have under 10,000 views: Report - Search Engine Land",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T17:45:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0JhVXFGY0FCdWhZV2ZpdGZ0X1RQbnBJYmpDZHNRVDBNUVg0SEx1YlpyX0h3am5MdnBQU0p0c050cURiX0pBSGdLWFZoTHFzU3ROZTVUTGFacFlSZ2Nud05xOE5EUUFVZXIxUnRxZ3VkbHNVNFRLN3VHWGo5bXJXLWlhTWNKdw?oc=5",
-      "summary": "Bu başlık Google News RSS aramasından alınmıştır. Yayıncının tam içeriği için bağlantıyı aç.",
-      "action": "Makaleyi aç; öğrenebileceğin bir fikri not et.",
-      "priority": "Okuma listesi",
-      "provider": "Google News RSS"
     }
   ],
   "sources": [
@@ -3241,7 +3241,7 @@
     {
       "id": "ns15",
       "name": "Simon Sinek",
-      "count": 7,
+      "count": 5,
       "status": "ok",
       "provider": "Google News RSS",
       "message": ""
@@ -3321,7 +3321,7 @@
     {
       "id": "ns25",
       "name": "Google Search Status Dashboard",
-      "count": 2,
+      "count": 3,
       "status": "ok",
       "provider": "Google News RSS",
       "message": ""
@@ -3385,9 +3385,9 @@
     {
       "id": "ns33",
       "name": "Meta for Business News",
-      "count": 6,
+      "count": 8,
       "status": "ok",
-      "provider": "Resmi RSS/Atom (yapılandırılmış)",
+      "provider": "Google News RSS",
       "message": ""
     },
     {
@@ -3409,7 +3409,7 @@
     {
       "id": "ns36",
       "name": "TikTok for Business",
-      "count": 1,
+      "count": 2,
       "status": "ok",
       "provider": "Google News RSS",
       "message": ""
@@ -3425,7 +3425,7 @@
     {
       "id": "ns38",
       "name": "LinkedIn Marketing Blog",
-      "count": 5,
+      "count": 6,
       "status": "ok",
       "provider": "Google News RSS",
       "message": ""
@@ -3446,7 +3446,7 @@
         "overview": "3 seçilmiş başlık"
       },
       {
-        "category": "Liderlik ve Davranış",
+        "category": "SaaS ve Growth",
         "count": 2,
         "overview": "2 seçilmiş başlık"
       },
@@ -3456,17 +3456,53 @@
         "overview": "2 seçilmiş başlık"
       },
       {
-        "category": "Customer Success ve CX",
-        "count": 1,
-        "overview": "1 seçilmiş başlık"
+        "category": "Liderlik ve Davranış",
+        "count": 2,
+        "overview": "2 seçilmiş başlık"
       },
       {
-        "category": "SaaS ve Growth",
+        "category": "Ücretli Reklamlar",
         "count": 1,
         "overview": "1 seçilmiş başlık"
       }
     ],
     "cards": [
+      {
+        "id": "auto-9935b53850acd7226995d226",
+        "source": "OpenAI",
+        "category": "Yapay Zekâ",
+        "title": "Introducing OpenAI Voyager",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+        "basis": "publisher_excerpt"
+      },
+      {
+        "id": "auto-f86669c2de5c59a49cb46b52",
+        "source": "SaaStr Podcast",
+        "category": "SaaS ve Growth",
+        "title": "Nothing in B2B Is Inevitable Anymore: Live from Granola HQ on Agents That Fire Vendors, Million-Dollar AEs and One-Year Contracts",
+        "summary": "We went LIVE at Granola HQ with 100+ folks crammed into the room. It was 8x oversubscribed. The first question was which advice I’d take back after years of giving it to founders. Our tagline in 2015 was “From Impossible to Inevit",
+        "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
+        "basis": "publisher_excerpt"
+      },
+      {
+        "id": "auto-446ffdd3202a17c57ae8693b",
+        "source": "OpenAI",
+        "category": "Yapay Zekâ",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+        "basis": "publisher_excerpt"
+      },
+      {
+        "id": "auto-b15f603542e7bdef2a3ab2b1",
+        "source": "SaaStr Podcast",
+        "category": "SaaS ve Growth",
+        "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+        "summary": "The deeper cuts: why Exa looked cheap until we ran it at scale, what worries me about ClickHouse at $25B, and why super reps came true and didn’t matter Thursday’s recap covered the news: Meta locking out Instinct, OpenAI’s miss, ",
+        "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
+        "basis": "publisher_excerpt"
+      },
       {
         "id": "auto-e3d84f509a3f444fed664f1a",
         "source": "Google AI",
@@ -3477,97 +3513,213 @@
         "basis": "title_only"
       },
       {
-        "id": "auto-86f6f8860f562826aa2ad6bb",
-        "source": "Intercom Blog",
-        "category": "Customer Success ve CX",
-        "title": "Delivering a world-class customer support experience • Simone Ricci • Fin Academy - Emeritus",
+        "id": "auto-506bb6f4ca741d0a310a6502",
+        "source": "Shopify Blog",
+        "category": "E-ticaret ve CRM",
+        "title": "[Offer] Lightweight EU withdrawal button (Directive 2023/2673) + store credit (+10%) retention workflow — looking for 3 EU pilot stores - Shopify Community",
         "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-        "relevance": "Konu, takip ettiğin Customer Success ve CX alanıyla ilgili.",
+        "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
         "basis": "title_only"
       },
       {
-        "id": "auto-64c8c50cd839099600022bef",
-        "source": "SaaStr Podcast",
-        "category": "SaaS ve Growth",
-        "title": "Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
-        "summary": "Matt Renner is President and CRO of Google Cloud. He ran US Enterprise at Microsoft before that, and before Microsoft he led cloud sales at Salesforce. He joined Google in March 2023, as the Microsoft and OpenAI partnership was ge",
-        "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
-        "basis": "publisher_excerpt"
-      },
-      {
-        "id": "auto-55cbbc3158f7a931e46126f9",
-        "source": "Google AI",
-        "category": "Yapay Zekâ",
-        "title": "The biggest upgrade to Gemini Live yet - blog.google",
+        "id": "auto-908d957bb6d18f209970a089",
+        "source": "Shopify Blog",
+        "category": "E-ticaret ve CRM",
+        "title": "SyncReply - Support inbox with each customer's orders beside every email - Shopify App Store",
         "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-        "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+        "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
         "basis": "title_only"
       },
       {
-        "id": "auto-f95390ca7eeae7011e86de99",
-        "source": "Anthropic",
-        "category": "Yapay Zekâ",
-        "title": "- Anthropic",
-        "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-        "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
-        "basis": "title_only"
-      },
-      {
-        "id": "auto-b68e32f331b20dab13386c61",
+        "id": "auto-28e534dd8c493359ba6ab966",
         "source": "Harvard Business Review",
         "category": "Liderlik ve Davranış",
-        "title": "Subscribe to HBR - Harvard Business Review",
+        "title": "How McDonald’s Is Reinventing Its Strategy - Harvard Business Review",
         "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
         "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
         "basis": "title_only"
       },
       {
-        "id": "auto-bd670b61310b924eb6f1fbb8",
-        "source": "Shopify Blog",
-        "category": "E-ticaret ve CRM",
-        "title": "Seasonal reordering after Stocky: a small app that forecasts 4 weeks ahead and drafts your reorder list - Shopify Community",
+        "id": "auto-c520c73c5b14bd7769e48740",
+        "source": "Meta for Business News",
+        "category": "Ücretli Reklamlar",
+        "title": "Download Facebook to find something totally you on Marketplace. - Facebook",
         "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-        "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
+        "relevance": "Konu, takip ettiğin Ücretli Reklamlar alanıyla ilgili.",
         "basis": "title_only"
       },
       {
-        "id": "auto-4fac26e6d758718c7a19b4d7",
-        "source": "Shopify Blog",
-        "category": "E-ticaret ve CRM",
-        "title": "[Offer] Free app: delivery dates on product pages + processing time per collection (disclosure: I built it) - Shopify Community",
-        "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-        "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
-        "basis": "title_only"
-      },
-      {
-        "id": "auto-b28e6679f075f4461e80534c",
+        "id": "auto-2cd3897cade37e5e6b24dbc1",
         "source": "Harvard Business Review",
         "category": "Liderlik ve Davranış",
-        "title": "Natura: Back to the Future ^ 627052 - Harvard Business Review",
+        "title": "When Green Means Cheaper, Faster, and Better - Harvard Business Review",
         "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
         "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
         "basis": "title_only"
       }
     ],
     "note": "Başlık ve RSS açıklaması esas alınmıştır. Tam metin okunmadı; otomatik AI yorumu bulunmuyor.",
-    "date": "2026-12-20",
-    "generatedAt": "2026-12-20T12:48:23+00:00",
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-21T16:03:40+00:00",
     "scope": "last24h",
-    "poolCount": 20,
+    "poolCount": 33,
     "articleIds": [
+      "auto-9935b53850acd7226995d226",
+      "auto-f86669c2de5c59a49cb46b52",
+      "auto-446ffdd3202a17c57ae8693b",
+      "auto-b15f603542e7bdef2a3ab2b1",
       "auto-e3d84f509a3f444fed664f1a",
-      "auto-86f6f8860f562826aa2ad6bb",
-      "auto-64c8c50cd839099600022bef",
-      "auto-55cbbc3158f7a931e46126f9",
-      "auto-f95390ca7eeae7011e86de99",
-      "auto-b68e32f331b20dab13386c61",
-      "auto-bd670b61310b924eb6f1fbb8",
-      "auto-4fac26e6d758718c7a19b4d7",
-      "auto-b28e6679f075f4461e80534c"
+      "auto-506bb6f4ca741d0a310a6502",
+      "auto-908d957bb6d18f209970a089",
+      "auto-28e534dd8c493359ba6ab966",
+      "auto-c520c73c5b14bd7769e48740",
+      "auto-2cd3897cade37e5e6b24dbc1"
     ],
-    "selectedCount": 9
+    "selectedCount": 10
   },
   "digestHistory": [
+    {
+      "mode": "headlines",
+      "headline": "Günün kaynaklı okuma özeti",
+      "intro": "Yeni yayımlanan başlıklardan hızlı bir okuma listesi hazırlandı. En çok seçilen alan: Yapay Zekâ.",
+      "sections": [
+        {
+          "category": "Yapay Zekâ",
+          "count": 3,
+          "overview": "3 seçilmiş başlık"
+        },
+        {
+          "category": "SaaS ve Growth",
+          "count": 2,
+          "overview": "2 seçilmiş başlık"
+        },
+        {
+          "category": "E-ticaret ve CRM",
+          "count": 2,
+          "overview": "2 seçilmiş başlık"
+        },
+        {
+          "category": "Liderlik ve Davranış",
+          "count": 2,
+          "overview": "2 seçilmiş başlık"
+        },
+        {
+          "category": "Ücretli Reklamlar",
+          "count": 1,
+          "overview": "1 seçilmiş başlık"
+        }
+      ],
+      "cards": [
+        {
+          "id": "auto-9935b53850acd7226995d226",
+          "source": "OpenAI",
+          "category": "Yapay Zekâ",
+          "title": "Introducing OpenAI Voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+          "basis": "publisher_excerpt"
+        },
+        {
+          "id": "auto-f86669c2de5c59a49cb46b52",
+          "source": "SaaStr Podcast",
+          "category": "SaaS ve Growth",
+          "title": "Nothing in B2B Is Inevitable Anymore: Live from Granola HQ on Agents That Fire Vendors, Million-Dollar AEs and One-Year Contracts",
+          "summary": "We went LIVE at Granola HQ with 100+ folks crammed into the room. It was 8x oversubscribed. The first question was which advice I’d take back after years of giving it to founders. Our tagline in 2015 was “From Impossible to Inevit",
+          "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
+          "basis": "publisher_excerpt"
+        },
+        {
+          "id": "auto-446ffdd3202a17c57ae8693b",
+          "source": "OpenAI",
+          "category": "Yapay Zekâ",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+          "basis": "publisher_excerpt"
+        },
+        {
+          "id": "auto-b15f603542e7bdef2a3ab2b1",
+          "source": "SaaStr Podcast",
+          "category": "SaaS ve Growth",
+          "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+          "summary": "The deeper cuts: why Exa looked cheap until we ran it at scale, what worries me about ClickHouse at $25B, and why super reps came true and didn’t matter Thursday’s recap covered the news: Meta locking out Instinct, OpenAI’s miss, ",
+          "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
+          "basis": "publisher_excerpt"
+        },
+        {
+          "id": "auto-e3d84f509a3f444fed664f1a",
+          "source": "Google AI",
+          "category": "Yapay Zekâ",
+          "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
+          "basis": "title_only"
+        },
+        {
+          "id": "auto-506bb6f4ca741d0a310a6502",
+          "source": "Shopify Blog",
+          "category": "E-ticaret ve CRM",
+          "title": "[Offer] Lightweight EU withdrawal button (Directive 2023/2673) + store credit (+10%) retention workflow — looking for 3 EU pilot stores - Shopify Community",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
+          "basis": "title_only"
+        },
+        {
+          "id": "auto-908d957bb6d18f209970a089",
+          "source": "Shopify Blog",
+          "category": "E-ticaret ve CRM",
+          "title": "SyncReply - Support inbox with each customer's orders beside every email - Shopify App Store",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
+          "basis": "title_only"
+        },
+        {
+          "id": "auto-28e534dd8c493359ba6ab966",
+          "source": "Harvard Business Review",
+          "category": "Liderlik ve Davranış",
+          "title": "How McDonald’s Is Reinventing Its Strategy - Harvard Business Review",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
+          "basis": "title_only"
+        },
+        {
+          "id": "auto-c520c73c5b14bd7769e48740",
+          "source": "Meta for Business News",
+          "category": "Ücretli Reklamlar",
+          "title": "Download Facebook to find something totally you on Marketplace. - Facebook",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin Ücretli Reklamlar alanıyla ilgili.",
+          "basis": "title_only"
+        },
+        {
+          "id": "auto-2cd3897cade37e5e6b24dbc1",
+          "source": "Harvard Business Review",
+          "category": "Liderlik ve Davranış",
+          "title": "When Green Means Cheaper, Faster, and Better - Harvard Business Review",
+          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
+          "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
+          "basis": "title_only"
+        }
+      ],
+      "note": "Başlık ve RSS açıklaması esas alınmıştır. Tam metin okunmadı; otomatik AI yorumu bulunmuyor.",
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T16:03:40+00:00",
+      "scope": "last24h",
+      "poolCount": 33,
+      "articleIds": [
+        "auto-9935b53850acd7226995d226",
+        "auto-f86669c2de5c59a49cb46b52",
+        "auto-446ffdd3202a17c57ae8693b",
+        "auto-b15f603542e7bdef2a3ab2b1",
+        "auto-e3d84f509a3f444fed664f1a",
+        "auto-506bb6f4ca741d0a310a6502",
+        "auto-908d957bb6d18f209970a089",
+        "auto-28e534dd8c493359ba6ab966",
+        "auto-c520c73c5b14bd7769e48740",
+        "auto-2cd3897cade37e5e6b24dbc1"
+      ],
+      "selectedCount": 10
+    },
     {
       "mode": "headlines",
       "headline": "Günün kaynaklı okuma özeti",
@@ -5194,153 +5346,6 @@
         "auto-65ac5823e7d8c013fb2d539d",
         "auto-ea32a57cdad4fd3086b78c80",
         "auto-771d0462f4c35acccff84116"
-      ],
-      "selectedCount": 10
-    },
-    {
-      "mode": "headlines",
-      "headline": "Günün kaynaklı okuma özeti",
-      "intro": "Yeni yayımlanan başlıklardan hızlı bir okuma listesi hazırlandı. En çok seçilen alan: Yapay Zekâ.",
-      "sections": [
-        {
-          "category": "Yapay Zekâ",
-          "count": 3,
-          "overview": "3 seçilmiş başlık"
-        },
-        {
-          "category": "E-ticaret ve CRM",
-          "count": 2,
-          "overview": "2 seçilmiş başlık"
-        },
-        {
-          "category": "Liderlik ve Davranış",
-          "count": 2,
-          "overview": "2 seçilmiş başlık"
-        },
-        {
-          "category": "SaaS ve Growth",
-          "count": 1,
-          "overview": "1 seçilmiş başlık"
-        },
-        {
-          "category": "SEO ve Google Search",
-          "count": 1,
-          "overview": "1 seçilmiş başlık"
-        },
-        {
-          "category": "Customer Success ve CX",
-          "count": 1,
-          "overview": "1 seçilmiş başlık"
-        }
-      ],
-      "cards": [
-        {
-          "id": "auto-af95f7e26efe8f57fd1bdb4e",
-          "source": "SaaStr Podcast",
-          "category": "SaaS ve Growth",
-          "title": "I’m Done Investing in AI That Just Steals Software Budget. Show Me Deals 2x Bigger Than the Pre-AI Incumbents’",
-          "summary": "I’ve had a run of founder meetings over the past few weeks that all ended up in the same place, so let me summarize where I’ve landed. Personally, I won’t invest in an agentic B2B company anymore at SaaStr Fund, no matter how good",
-          "relevance": "Konu, takip ettiğin SaaS ve Growth alanıyla ilgili.",
-          "basis": "publisher_excerpt"
-        },
-        {
-          "id": "auto-771d0462f4c35acccff84116",
-          "source": "HubSpot Blog",
-          "category": "E-ticaret ve CRM",
-          "title": "Customer service growing pains (and how to fix them) - HubSpot Blog",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-9d3a7fef74b3b263a2feb930",
-          "source": "Harvard Business Review",
-          "category": "Liderlik ve Davranış",
-          "title": "Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First - Harvard Business Review",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-7cadf06b65e4ac08b97a42f0",
-          "source": "Anthropic",
-          "category": "Yapay Zekâ",
-          "title": "- Anthropic",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-c55508c57fe29b8b57a2f00e",
-          "source": "Harvard Business Review",
-          "category": "Liderlik ve Davranış",
-          "title": "Research Roundup: Team Gossip, Negotiation’s “Class Ceiling,” and How Leaders Can Share Authentically - Harvard Business Review",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Liderlik ve Davranış alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-f95390ca7eeae7011e86de99",
-          "source": "Anthropic",
-          "category": "Yapay Zekâ",
-          "title": "- Anthropic",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-ea5e90baddff252d288ac480",
-          "source": "Search Engine Land",
-          "category": "SEO ve Google Search",
-          "title": "What Google’s new AI search click data reveals across 52 websites - Search Engine Land",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin SEO ve Google Search alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-82059c00d30c12fdcfe87030",
-          "source": "Google AI",
-          "category": "Yapay Zekâ",
-          "title": "Relive your favorite 2026 moments with Google Photos Recap - blog.google",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Yapay Zekâ alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-a5e66cd336864b2ed923ebec",
-          "source": "Intercom Blog",
-          "category": "Customer Success ve CX",
-          "title": "Opens article dropdown should insert the public Help Center URL for unlisted articles - Intercom Community",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin Customer Success ve CX alanıyla ilgili.",
-          "basis": "title_only"
-        },
-        {
-          "id": "auto-d0a5a8870d708a5bf5f40537",
-          "source": "Shopify Blog",
-          "category": "E-ticaret ve CRM",
-          "title": "[Offer] InfluenceGift - Shopify Community",
-          "summary": "Yalnızca yayın başlığı mevcut; makale ayrıntılarına ilişkin doğrulanmış bir özet yok.",
-          "relevance": "Konu, takip ettiğin E-ticaret ve CRM alanıyla ilgili.",
-          "basis": "title_only"
-        }
-      ],
-      "note": "Başlık ve RSS açıklaması esas alınmıştır. Tam metin okunmadı; otomatik AI yorumu bulunmuyor.",
-      "date": "2026-12-07",
-      "generatedAt": "2026-12-07T20:07:59+00:00",
-      "scope": "last24h",
-      "poolCount": 24,
-      "articleIds": [
-        "auto-af95f7e26efe8f57fd1bdb4e",
-        "auto-771d0462f4c35acccff84116",
-        "auto-9d3a7fef74b3b263a2feb930",
-        "auto-7cadf06b65e4ac08b97a42f0",
-        "auto-c55508c57fe29b8b57a2f00e",
-        "auto-f95390ca7eeae7011e86de99",
-        "auto-ea5e90baddff252d288ac480",
-        "auto-82059c00d30c12fdcfe87030",
-        "auto-a5e66cd336864b2ed923ebec",
-        "auto-d0a5a8870d708a5bf5f40537"
       ],
       "selectedCount": 10
     }
